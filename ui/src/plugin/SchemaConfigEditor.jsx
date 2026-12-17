@@ -12,6 +12,7 @@ import {
   OutlinedEnumRenderer,
   OutlinedOneOfEnumRenderer,
 } from './OutlinedRenderers'
+import { ArrayControlRenderer, ArrayLayoutRenderer } from './ArrayRenderers'
 
 // Error boundary for catching JSONForms rendering errors
 class SchemaErrorBoundary extends React.Component {
@@ -132,6 +133,8 @@ const customRenderers = [
   OutlinedNumberRenderer,
   OutlinedEnumRenderer,
   OutlinedOneOfEnumRenderer,
+  ArrayControlRenderer,
+  ArrayLayoutRenderer,
   // Then all the standard material renderers
   ...materialRenderers,
 ]
